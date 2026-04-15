@@ -1,0 +1,22 @@
+[
+  {
+    "tipe": "materi",
+    "judul": "Perulangan (Looping)",
+    "oleh": "Kelompok 5",
+    "file_persentasi": "/file/persentasi_perulangan_kelompok5.pptx",
+    "file_makalah": "/file/makalah_perulangan_kelompok5.docx",
+    "penyusun": [
+      "Ahmad Sufi Zulfikar",
+      "Jejen Juanda",
+      "Novita Sary Tiara",
+      "Suardi",
+      "Tirto Purwadi"
+    ]
+  },
+  {
+    "tipe": "halaman",
+    "judul": "Blind Coding ID",
+    "oleh": "Jejen Juanda",
+    "url_halaman": "/galeri/001.html"
+  }
+]
