@@ -1,0 +1,22 @@
+[
+  {
+    "judul": "Halaman Utama",
+    "url": "/index.html"
+  },
+  {
+    "judul": "Aplikasi",
+    "url": "/aplikasi/index.html"
+  },
+  {
+    "judul": "Artikel",
+    "url": "/artikel/index.html"
+  },
+  {
+    "judul": "Galeri",
+    "url": "/galeri/index.html"
+  },
+  {
+    "judul": "Tentang Kami",
+    "url": "/tentang.html"
+  }
+]
