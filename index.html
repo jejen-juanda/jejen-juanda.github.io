@@ -3,11 +3,17 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Flanet Kreatif</title>
-    <meta name="description" content="Komunitas koding yang kreatif">
+    <title>Flanet Kreatif | Portofolio Jejen Juanda</title>
+    <meta name="description" content="Portofolio, proyek, artikel, dan arsip pembelajaran Jejen Juanda bersama Flanet Kreatif.">
     <meta name="author" content="Kelompok 5">
     
     <link rel="stylesheet" href="/assets/styles/style.css">
+    <meta name="theme-color" content="#1e3a8a">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Flanet Kreatif | Portofolio Jejen Juanda">
+    <meta property="og:description" content="Portofolio, proyek, artikel, dan arsip pembelajaran Jejen Juanda bersama Flanet Kreatif.">
+    <meta property="og:image" content="https://jejen-juanda.github.io/assets/image/logo.jpg">
+    <link rel="icon" href="/assets/image/logo.jpg">
 </head>
 <body>
     
@@ -23,19 +29,21 @@
         <section role="region" aria-label="Konten Utama">
             
             <div>
-                <article>
-                    <h2>Halaman Utama</h2>
-                    <p>Selamat datang di Website Flanet Kreatif!</p>
-                    <p>Ini adalah buah karya kami, kelompok lima dalam mata kuliah PEMROGRAMAN WEB 1 untuk semester lima di Universitas Pamulang.</p>
-                    <p>Terimakasih kepada bapak DOLA IRWANTO S.Kom yang telah mengajar di kelas kami.</p>
+                <article class="hero">
+                    <p class="label-kategori">Portofolio dan komunitas belajar</p>
+                    <h2>Halo, saya Jejen Juanda</h2>
+                    <p>Saya programmer Python/data yang membangun bot, otomasi laporan, dan solusi berbasis PostgreSQL serta MySQL untuk VPS Ubuntu dan Termux.</p>
+                    <p class="aksi-hero"><a class="tombol-utama" href="/aplikasi/index.html">Lihat proyek</a> <a href="https://github.com/jejen-juanda" rel="noopener noreferrer">GitHub saya</a></p>
                 </article>
                 <article>
-                    <h2>Tugas Kelompok Lima</h2>
-                    <p>Berikut ini adalah tugas presentasi kami yang telah di presentasikan di kelas:</p>
-                    <p>
-                        <a href="/file/makalah_perulangan_kelompok5.docx" download>?? Download Makalah</a><br>
-                        <a href="/file/persentasi_perulangan_kelompok5.pptx" download>?? Download Presentasi</a>
-                    </p>
+                    <h2>Proyek unggulan</h2>
+                    <div id="proyek" class="grid-proyek" data-unggulan="true" aria-live="polite"></div>
+                </article>
+                <article>
+                    <h2>Arsip Flanet Kreatif</h2>
+                    <p>Website ini berawal dari karya Kelompok 5 pada mata kuliah Pemrograman Web 1, semester lima, Universitas Pamulang.</p>
+                    <p>Terima kasih kepada Bapak Dola Irwanto, S.Kom., yang telah mengajar di kelas kami.</p>
+                    <p><a href="/file/makalah_perulangan_kelompok5.docx" download>Unduh makalah</a> | <a href="/file/persentasi_perulangan_kelompok5.pptx" download>Unduh presentasi</a></p>
                     <p><q>Happy coding, and happy learning!</q></p>
                 </article>
             </div>
@@ -59,7 +67,7 @@
     <a href="#konten" style="margin-right: 15px;">Kembali ke atas</a>
     <a href="/index.html">Halaman Utama</a>
 </nav>
-        <p style="margin-top: 15px; font-size: 0.9em;">&copy; 2026 Flanet Kreatif. All rights reserved.</p>
+        <p style="margin-top: 15px; font-size: 0.9em;">&copy; <span data-tahun>2026</span> Flanet Kreatif. All rights reserved.</p>
     </footer>
 
     <script src="/assets/js/app.js"></script>

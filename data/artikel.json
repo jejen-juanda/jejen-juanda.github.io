@@ -1,10 +1,12 @@
 [
   {
     "judul": "Anatomi Website",
-    "url": "/artikel/00.html"
+    "url": "/artikel/00.html",
+    "ringkasan": "Pengenalan HTML, CSS, JavaScript, dan cara website bekerja."
   },
   {
     "judul": "Perulangan For",
-    "url": "/artikel/01.html"
+    "url": "/artikel/01.html",
+    "ringkasan": "Pembelajaran konsep dan penggunaan perulangan for."
   }
 ]

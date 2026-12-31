@@ -214,3 +214,103 @@ nav ul li a:hover {
         padding: 0.5rem 1rem;
     }
 }
+/* Modernisasi portofolio, tema gelap, dan komponen interaktif */
+:root {
+    --warna-kartu: #ffffff;
+    --warna-garis: #dbe3ef;
+    --bayangan: 0 10px 30px rgba(30, 58, 138, 0.10);
+}
+html[data-tema="gelap"] {
+    --warna-primer: #93c5fd;
+    --warna-sekunder: #60a5fa;
+    --warna-latar: #0f172a;
+    --warna-teks: #e5e7eb;
+    --warna-putih: #111827;
+    --warna-kartu: #1e293b;
+    --warna-garis: #334155;
+    --bayangan: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+body, header, section > div, aside, .kartu-proyek, .kartu-galeri {
+    transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+header img { border-radius: 24px; }
+.label-situs, .label-kategori {
+    color: var(--warna-sekunder);
+    font-size: 0.82rem;
+    font-weight: 800;
+    letter-spacing: 0.12em;
+    text-align: center;
+    text-transform: uppercase;
+}
+.hero .label-kategori, .kartu-proyek .label-kategori { text-align: left; }
+.waktu-situs { text-align: center; }
+.tombol-tema, .tombol-utama {
+    background: var(--warna-primer);
+    border: 0;
+    border-radius: 999px;
+    color: #ffffff;
+    cursor: pointer;
+    display: inline-block;
+    font: inherit;
+    font-weight: 700;
+    padding: 0.65rem 1.1rem;
+}
+html[data-tema="gelap"] .tombol-tema,
+html[data-tema="gelap"] .tombol-utama { color: #0f172a; }
+.tombol-tema:focus-visible, .tombol-utama:focus-visible,
+a:focus-visible, input:focus-visible {
+    outline: 3px solid var(--warna-aksen);
+    outline-offset: 3px;
+}
+.aksi-hero { align-items: center; display: flex; flex-wrap: wrap; gap: 1rem; }
+.grid-proyek {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    margin-top: 1rem;
+}
+.kartu-proyek, .kartu-galeri {
+    background: var(--warna-kartu);
+    border: 1px solid var(--warna-garis);
+    border-radius: 16px;
+    box-shadow: var(--bayangan);
+    padding: 1.25rem;
+}
+.kartu-proyek h3, .kartu-galeri h3 { text-align: left; }
+.kartu-proyek:hover, .kartu-galeri:hover { transform: translateY(-3px); }
+.daftar-teknologi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    list-style: none;
+    margin: 1rem 0;
+    padding: 0;
+}
+.daftar-teknologi li {
+    background: var(--warna-latar);
+    border: 1px solid var(--warna-garis);
+    border-radius: 999px;
+    font-size: 0.85rem;
+    padding: 0.25rem 0.65rem;
+}
+.tautan-kartu { font-weight: 800; }
+.kotak-cari {
+    background: var(--warna-kartu);
+    border: 1px solid var(--warna-garis);
+    border-radius: 12px;
+    color: var(--warna-teks);
+    display: block;
+    font: inherit;
+    margin: 0.5rem 0 1.25rem;
+    padding: 0.8rem 1rem;
+    width: 100%;
+}
+nav a[aria-current="page"] {
+    background: var(--warna-aksen);
+    color: #1e3a8a;
+}
+.pesan-galat { color: #dc2626; font-weight: 700; }
+iframe { aspect-ratio: 16 / 9; height: auto; max-width: 100%; width: 100%; }
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
+}
